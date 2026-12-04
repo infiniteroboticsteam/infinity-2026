@@ -17,12 +17,25 @@ async def M9():
     DRIVE_BASE.use_gyro(True)
     await DRIVE_BASE.arc(-750,-52)
     await DRIVE_LEFT.run_angle(300,-220)
-        
-    await DRIVE_BASE.straight(-500)
-    await DRIVE_BASE.straight(40)
-    await DRIVE_BASE.straight(-30)
-    await DRIVE_BASE.straight(150)
+    await DRIVE_BASE.straight(-100)
+    await LEFT_ATTACHMENT.run_angle(300,-70)    
+    await DRIVE_BASE.straight(-250)
+    
+    await DRIVE_BASE.straight(50)
+    DRIVE_BASE.settings(
+        straight_speed=100,
+        straight_acceleration=100,
+        turn_rate=500,
+        turn_acceleration=400,
+    )
+    await DRIVE_BASE.straight(80)
     await DRIVE_BASE.turn(40)
+    DRIVE_BASE.settings(
+        straight_speed=400,
+        straight_acceleration=400,
+        turn_rate=500,
+        turn_acceleration=400,
+    )
     await DRIVE_BASE.straight(800)
 
 

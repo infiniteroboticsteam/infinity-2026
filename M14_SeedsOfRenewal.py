@@ -16,7 +16,7 @@ async def M14():
         turn_acceleration=400,
     )
 
-    await DRIVE_BASE.straight(280)
+    await DRIVE_BASE.straight(300)
     await DRIVE_BASE.straight(-280) 
     
 if __name__ == "__main__":

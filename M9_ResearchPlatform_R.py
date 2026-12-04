@@ -18,9 +18,9 @@ async def M9():
     await DRIVE_BASE.arc(-750,-52)
     await DRIVE_LEFT.run_angle(300,-220)
         
-    await DRIVE_BASE.straight(-500)
-    await DRIVE_BASE.straight(20)
-    await DRIVE_BASE.straight(-20)
+    await DRIVE_BASE.straight(-400)
+    #await DRIVE_BASE.straight(80)
+    #await DRIVE_BASE.straight(-20)
     await DRIVE_BASE.straight(150)
     await DRIVE_BASE.turn(40)
     await DRIVE_BASE.straight(800)

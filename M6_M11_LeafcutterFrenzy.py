@@ -20,11 +20,11 @@ async def M6_M11():
         turn_rate=200,
         turn_acceleration=200,
     )
-    await DRIVE_BASE.straight(175)
+    await DRIVE_BASE.straight(205)
     await DRIVE_BASE.straight(-100)
     await DRIVE_BASE.turn(-60) 
     await DRIVE_BASE.arc(350,100)
-    await DRIVE_BASE.straight(135)
+    await DRIVE_BASE.straight(155)
     await DRIVE_LEFT.run_angle(360, -340)  # step 7 push leaves
     DRIVE_BASE.settings(
         straight_speed=100,
@@ -46,7 +46,7 @@ async def M6_M11():
         turn_rate=200,
         turn_acceleration=200,
     )
-    await DRIVE_BASE.turn(83)  # step 11 turn away from leaves
+    await DRIVE_BASE.turn(81)  # step 11 turn away from leaves
     await DRIVE_BASE.straight(800)  # step 12 go home
     """
     await DRIVE_BASE.straight(650)

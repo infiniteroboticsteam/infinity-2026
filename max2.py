@@ -9,11 +9,11 @@ async def main():
         turn_rate=500,
         turn_acceleration=400,
     )
-	await DRIVE_BASE.arc(-675,-60)
+	await DRIVE_BASE.arc(-650,-60)
 	await DRIVE_LEFT.run_angle(300,-250)
 	DRIVE_BASE.settings(
-        straight_speed=100,
-        straight_acceleration=100
+        straight_speed=400,
+        straight_acceleration=300
     )
 	await DRIVE_BASE.straight(-200)
 	await wait(500)

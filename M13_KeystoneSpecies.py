@@ -16,7 +16,7 @@ async def M13():
     )
     DRIVE_BASE.use_gyro(True)
     
-    await DRIVE_BASE.straight(720)
+    await DRIVE_BASE.straight(710)
     await DRIVE_BASE.turn(43)
     await DRIVE_BASE.straight(120)
     await DRIVE_BASE.straight(-100)
@@ -27,9 +27,9 @@ async def M13():
     await wait(500)
     await RIGHT_ATTACHMENT.run_angle(900,60)
 
-    await DRIVE_BASE.straight(-130)
+    await DRIVE_BASE.straight(-140)
     
-    await DRIVE_BASE.turn(15)
+    await DRIVE_RIGHT.run_angle(100,-34)
     await set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=500,

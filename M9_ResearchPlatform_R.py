@@ -9,8 +9,8 @@ async def M9():
     
     await set_drivebase()
     DRIVE_BASE.settings(
-        straight_speed=400,
-        straight_acceleration=400,
+        straight_speed=800,
+        straight_acceleration=800,
         turn_rate=500,
         turn_acceleration=400,
     )
@@ -18,12 +18,26 @@ async def M9():
     await DRIVE_BASE.arc(-750,-52)
     await DRIVE_LEFT.run_angle(300,-220)
         
-    await DRIVE_BASE.straight(-400)
+    await DRIVE_BASE.straight(-450)
     #await DRIVE_BASE.straight(80)
     #await DRIVE_BASE.straight(-20)
+    await set_drivebase()
+    DRIVE_BASE.settings(
+        straight_speed=100,
+        straight_acceleration=100,
+        turn_rate=500,
+        turn_acceleration=400,
+    )
     await DRIVE_BASE.straight(150)
     await DRIVE_BASE.turn(40)
-    await DRIVE_BASE.straight(800)
+    await set_drivebase()
+    DRIVE_BASE.settings(
+        straight_speed=800,
+        straight_acceleration=800,
+        turn_rate=500,
+        turn_acceleration=400,
+    )
+    await DRIVE_BASE.straight(750)
 
     #DRIVE_BASE.distance_control.limits(speed=500, acceleration=800, torque=1000)
 

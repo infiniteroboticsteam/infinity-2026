@@ -20,61 +20,29 @@ async def M6_M11():
         turn_rate=200,
         turn_acceleration=200,
     )
-    await DRIVE_BASE.straight(205)
+    await DRIVE_BASE.straight(195)
     await DRIVE_BASE.straight(-100)
     await DRIVE_BASE.turn(-60) 
     await DRIVE_BASE.arc(350,100)
-    await DRIVE_BASE.straight(155)
+    await DRIVE_BASE.straight(145)
     await DRIVE_LEFT.run_angle(360, -340)  # step 7 push leaves
     DRIVE_BASE.settings(
         straight_speed=100,
-        straight_acceleration=200,
+        straight_acceleration=100,
         turn_rate=200,
         turn_acceleration=200,
     )
     await DRIVE_BASE.straight(200)
-    DRIVE_BASE.settings(
-        straight_speed=500,
-        straight_acceleration=200,
-        turn_rate=200,
-        turn_acceleration=200,
-    )
-    await DRIVE_BASE.straight(-40)  # step 10 back up from handle
     DRIVE_BASE.settings(
         straight_speed=900,
         straight_acceleration=900,
         turn_rate=200,
         turn_acceleration=200,
     )
-    await DRIVE_BASE.turn(81)  # step 11 turn away from leaves
-    await DRIVE_BASE.straight(800)  # step 12 go home
-    """
-    await DRIVE_BASE.straight(650)
-    await DRIVE_BASE.turn(93) 
-    await DRIVE_BASE.straight(550)
-    await DRIVE_BASE.straight(-100)
-    
-    await DRIVE_BASE.straight(330)
-    await DRIVE_BASE.turn(45)
-    await DRIVE_BASE.arc(800,25)
-    await DRIVE_BASE.straight(50)
-    await DRIVE_LEFT.run_angle(360, -320)  # step 7 push leaves
-    DRIVE_BASE.settings(
-        straight_speed=100,
-        straight_acceleration=200,
-        turn_rate=200,
-        turn_acceleration=200,
-    )
-    await DRIVE_BASE.straight(200)
-    DRIVE_BASE.settings(
-        straight_speed=500,
-        straight_acceleration=200,
-        turn_rate=200,
-        turn_acceleration=200,
-    )
     await DRIVE_BASE.straight(-40)  # step 10 back up from handle
-    await DRIVE_BASE.turn(81)  # step 11 turn away from leaves
+    await DRIVE_BASE.turn(82)  # step 11 turn away from leaves
     await DRIVE_BASE.straight(800)  # step 12 go home
-"""
+
+
 if __name__ == "__main__":
     run_task(M6_M11())

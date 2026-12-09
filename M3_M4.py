@@ -13,7 +13,7 @@ async def M3_M4():
         turn_rate=100,
         turn_acceleration=400,
     )
-    
+
     # Step 2: Move into position and prepare the attachment to flip the rock.
     print("Step 2: Moving into position to flip the rock")
     await RIGHT_ATTACHMENT.run_angle(180, -100)
@@ -62,8 +62,7 @@ async def M3_M4():
         turn_rate=300,
         turn_acceleration=600,
     )
-    #await DRIVE_BASE.straight(440)
-    #await DRIVE_BASE.turn(-90)
+    # Curve away from the mission area to complete the route.
     await DRIVE_BASE.curve(-350, -160)
 if __name__ == "__main__":
     run_task(M3_M4())

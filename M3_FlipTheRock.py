@@ -22,7 +22,6 @@ async def M3():
         RIGHT_ATTACHMENT.run_angle(1000, -180),
 
     )
-    
 
 if __name__ == "__main__":
     run_task(M3())

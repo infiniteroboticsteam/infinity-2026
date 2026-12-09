@@ -5,8 +5,8 @@ from robot_config import DRIVE_RIGHT, LEFT_ATTACHMENT, RIGHT_ATTACHMENT
 from library import set_drivebase
 from robot_config import DRIVE_BASE
 
-
 async def M15():
+    # Initialize gyro control and drive settings.
     DRIVE_BASE.use_gyro(True)
     await set_drivebase()
     DRIVE_BASE.settings(
@@ -15,16 +15,18 @@ async def M15():
         turn_rate=500,
         turn_acceleration=400,
     )
-    
-  
-    
+
+    # Curve into the mission area.
     await DRIVE_BASE.curve(840,53)
-    
+
+    # Operate the right attachment and adjust the robot's position.
     await RIGHT_ATTACHMENT.run_angle(500,77)
     await DRIVE_BASE.curve(-50,53)
     #await DRIVE_BASE.curve(90,5)
     await DRIVE_BASE.straight(120)
     await wait(1000)
+
+    # Back away and turn to finish the route.
     await DRIVE_BASE.straight(-50)
     await DRIVE_BASE.turn(30)
     await DRIVE_BASE.straight(-800)
@@ -32,8 +34,7 @@ async def M15():
     #await DRIVE_RIGHT.run_angle(360, 260)
 
     """
-    
-    
+
     await DRIVE_BASE.straight(-55)
     await DRIVE_BASE.turn(30)
     await DRIVE_BASE.curve(-1000,50)

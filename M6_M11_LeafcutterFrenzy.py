@@ -5,6 +5,7 @@ from library import set_drivebase
 from robot_config import DRIVE_BASE
 
 async def M6_M11():    
+    # Initialize gyro control and set fast travel settings.
     set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=900,
@@ -13,6 +14,8 @@ async def M6_M11():
         turn_acceleration=200,
     )
     DRIVE_BASE.use_gyro(True)
+
+    # Navigate to the leaves.
     await DRIVE_BASE.arc(580,85)
     DRIVE_BASE.settings(
         straight_speed=900,
@@ -25,6 +28,8 @@ async def M6_M11():
     await DRIVE_BASE.turn(-60) 
     await DRIVE_BASE.arc(350,100)
     await DRIVE_BASE.straight(145)
+
+    # Push the leaves, then reduce speed for precise movement.
     await DRIVE_LEFT.run_angle(360, -340)  # step 7 push leaves
     DRIVE_BASE.settings(
         straight_speed=100,
@@ -33,6 +38,8 @@ async def M6_M11():
         turn_acceleration=200,
     )
     await DRIVE_BASE.straight(200)
+
+    # Back away from the handle, turn, and return home.
     DRIVE_BASE.settings(
         straight_speed=900,
         straight_acceleration=900,
@@ -40,9 +47,8 @@ async def M6_M11():
         turn_acceleration=200,
     )
     await DRIVE_BASE.straight(-40)  # step 10 back up from handle
-    await DRIVE_BASE.turn(82)  # step 11 turn away from leaves
+    await DRIVE_BASE.turn(83)  # step 11 turn away from leaves
     await DRIVE_BASE.straight(800)  # step 12 go home
-
 
 if __name__ == "__main__":
     run_task(M6_M11())

@@ -25,13 +25,14 @@ async def M15():
     #await DRIVE_BASE.curve(90,5)
     await DRIVE_BASE.straight(120)
     await wait(1000)
-    await DRIVE_BASE.straight(-48)
+    await DRIVE_BASE.straight(-50)
     await DRIVE_BASE.turn(30)
-    await DRIVE_BASE.curve(-1200,50)
+    await DRIVE_BASE.straight(-800)
+    #await DRIVE_BASE.curve(-1300,40)
     #await DRIVE_RIGHT.run_angle(360, 260)
 
     """
-    await DRIVE_BASE.straight(85)
+    
     
     await DRIVE_BASE.straight(-55)
     await DRIVE_BASE.turn(30)

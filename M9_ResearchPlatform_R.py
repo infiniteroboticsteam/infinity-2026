@@ -9,8 +9,8 @@ async def M9():
     # Initialize gyro control and drive settings.
     await set_drivebase()
     DRIVE_BASE.settings(
-        straight_speed=800,
-        straight_acceleration=800,
+        straight_speed=500,
+        straight_acceleration=500,
         turn_rate=500,
         turn_acceleration=400,
     )

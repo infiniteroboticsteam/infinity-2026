@@ -17,11 +17,11 @@ async def M9():
     DRIVE_BASE.use_gyro(True)
 
     # Approach the platform and operate the left attachment.
-    await DRIVE_BASE.arc(-750,-52)
+    await DRIVE_BASE.arc(-650,-58)
     await DRIVE_LEFT.run_angle(300,-220)
 
     # Back away, then reset settings for precise repositioning.
-    await DRIVE_BASE.straight(-450)
+    await DRIVE_BASE.straight(-455)
     #await DRIVE_BASE.straight(80)
     #await DRIVE_BASE.straight(-20)
     await set_drivebase()
@@ -34,7 +34,7 @@ async def M9():
 
     # Turn into position and drive forward to finish the route.
     await DRIVE_BASE.straight(150)
-    await DRIVE_BASE.turn(40)
+    await DRIVE_BASE.turn(35)
     await set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=800,
@@ -43,7 +43,7 @@ async def M9():
         turn_acceleration=400,
     )
 
-    await DRIVE_BASE.straight(750)
+    await DRIVE_BASE.straight(755)
 
     #DRIVE_BASE.distance_control.limits(speed=500, acceleration=800, torque=1000)
 

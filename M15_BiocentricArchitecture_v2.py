@@ -17,17 +17,17 @@ async def M15():
     )
 
     # Curve into the mission area.
-    await DRIVE_BASE.curve(840,53)
-
+    await DRIVE_BASE.curve(665,50)
+    await DRIVE_BASE.straight(240)
     # Operate the right attachment and adjust the robot's position.
-    await RIGHT_ATTACHMENT.run_angle(500,77)
+    await RIGHT_ATTACHMENT.run_angle(300,77)
     await DRIVE_BASE.curve(-50,53)
     #await DRIVE_BASE.curve(90,5)
-    await DRIVE_BASE.straight(120)
+    await DRIVE_BASE.straight(110)
     await wait(1000)
 
     # Back away and turn to finish the route.
-    await DRIVE_BASE.straight(-50)
+    await DRIVE_BASE.straight(-48)
     await DRIVE_BASE.turn(30)
     await DRIVE_BASE.straight(-800)
     #await DRIVE_BASE.curve(-1300,40)

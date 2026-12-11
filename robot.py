@@ -4,7 +4,7 @@ from pybricks.tools import multitask, run_task, wait
 from M12_ForestElder import M12
 from M13_KeystoneSpecies import M13
 from M14_SeedsOfRenewal import M14
-from M15_BiocentricArchitecture_v2 import M15
+from M15_BiocentricArchitecture import M15
 import M3_M4 as M3_M4
 from M4_LuckyLeaves import M4
 from M5_ReachingRoots import M5
@@ -12,6 +12,8 @@ from M6_M11_LeafcutterFrenzy import M6_M11
 from M7_Mycelium import M7
 from M7_M13 import M7_M13
 from M9_ResearchPlatform_R import M9
+from M9_ResearchPlatform import M9_Max
+from BackM11 import BackM11
 from ResetArmPosition import ResetArmPosition
 from RobotMotorReset import RobotMotorReset
 from BatteryTest import BatteryTest
@@ -48,12 +50,13 @@ async def main():
     await add_program(M3, '2', Color.YELLOW)
     await add_program(M5, '3', Color.RED)
     await add_program(M9, '4', Color.RED)
+    await add_program(M9_Max, '6', Color.RED)
     await add_program(M6_M11, '5', Color.RED) #Move From Left home to Right Home
     await add_program(M7, 'A', Color.RED) #mycelium
     await add_program(M13, 'B', Color.RED) #keystone species
     await add_program(M15, 'C', Color.RED) #biocentric architecture
     await add_program(M14, 'D', Color.RED) #seeds of renewal
-    await add_program(M12, 'E', Color.RED) #forest elder
+    await add_program(BackM11, 'E', Color.RED) #get the M11 if not hit
     await add_program(ResetArmPosition, 'R', Color.RED)
     await add_program(RobotMotorReset, 'M', Color.RED)
     await add_program(BatteryTest, 'T', Color.RED)

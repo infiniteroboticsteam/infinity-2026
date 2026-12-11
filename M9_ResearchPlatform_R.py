@@ -22,8 +22,8 @@ async def M9():
 
     # Back away, then reset settings for precise repositioning.
     await DRIVE_BASE.straight(-450)
-    await DRIVE_BASE.straight(70)
-    await DRIVE_BASE.straight(-70)
+    #await DRIVE_BASE.straight(70)
+    #await DRIVE_BASE.straight(-70)
     await set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=100,
@@ -45,29 +45,6 @@ async def M9():
 
     await DRIVE_BASE.straight(750)
 
-    #DRIVE_BASE.distance_control.limits(speed=500, acceleration=800, torque=1000)
-
-    #await DRIVE_BASE.straight(600)
-    #await DRIVE_BASE.straight(-20)
-    #await DRIVE_BASE.straight(20)
-    #await DRIVE_BASE.straight(-20)
-    #await DRIVE_BASE.straight(20)
-
-    #await DRIVE_BASE.straight(-150)
-    #await DRIVE_BASE.turn(40)
-    #await DRIVE_BASE.straight(-800)
-    #await DRIVE_BASE.arc(-1000,-70)
-    #await RIGHT_ATTACHMENT.r5n_angle(1000, -180)
-    #await RIGHT_ATTACHMENT.run_angle(1000, -90),
-    #await DRIVE_BASE.straight(790),
-
-    #RIGHT_ATTACHMENT.control.limits(
-    #    speed=1100,
-    #    acceleration=20000,
-    #    torque=1000,
-    #)
-    #await RIGHT_ATTACHMENT.run_angle(1000, 180)    
-    #await DRIVE_BASE.straight(-800),
 
 if __name__ == "__main__":
     run_task(M9())

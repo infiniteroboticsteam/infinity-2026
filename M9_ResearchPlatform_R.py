@@ -17,7 +17,7 @@ async def M9():
     DRIVE_BASE.use_gyro(True)
 
     # Approach the platform and operate the left attachment.
-    await DRIVE_BASE.arc(-660,-66)
+    await DRIVE_BASE.arc(-580,-63)
     await DRIVE_LEFT.run_angle(300,-280)
 
     # Back away, then reset settings for precise repositioning.

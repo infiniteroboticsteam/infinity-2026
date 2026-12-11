@@ -70,9 +70,5 @@ async def M1_M2():
 	#await DRIVE_BASE.curve(-400, -60)
 	#await DRIVE_BASE.straight(100)
 	print("Return complete")
-	
-	
-	
-
 if __name__ == "__main__":
 	run_task(M1_M2())

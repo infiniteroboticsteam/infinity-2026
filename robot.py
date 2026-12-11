@@ -17,7 +17,7 @@ from RobotMotorReset import RobotMotorReset
 from BatteryTest import BatteryTest
 from library import set_drivebase, print_drivebase_settings
 from ui import add_program, user_interface
-
+from BackM11 import BackM11
 from M1_DroneSurvey import M1
 from M1_M2 import M1_M2
 from M3_FlipTheRock import M3
@@ -53,7 +53,7 @@ async def main():
     await add_program(M13, 'B', Color.RED) #keystone species
     await add_program(M15, 'C', Color.RED) #biocentric architecture
     await add_program(M14, 'D', Color.RED) #seeds of renewal
-    await add_program(M12, 'E', Color.RED) #forest elder
+    await add_program(BackM11, 'E', Color.RED) #Backup plan for M11
     await add_program(ResetArmPosition, 'R', Color.RED)
     await add_program(RobotMotorReset, 'M', Color.RED)
     await add_program(BatteryTest, 'T', Color.RED)

@@ -4,7 +4,7 @@ from pybricks.tools import multitask, run_task, wait
 from M12_ForestElder import M12
 from M13_KeystoneSpecies import M13
 from M14_SeedsOfRenewal import M14
-from M15_BiocentricArchitecture_v2 import M15
+from M15_BiocentricArchitecture import M15
 import M3_M4 as M3_M4
 from M4_LuckyLeaves import M4
 from M5_ReachingRoots import M5

@@ -1,0 +1,35 @@
+
+from pybricks.tools import multitask, run_task, wait
+from robot_config import DRIVE_LEFT, DRIVE_RIGHT, LEFT_ATTACHMENT, RIGHT_ATTACHMENT
+
+from library import set_drivebase
+from robot_config import DRIVE_BASE
+
+async def M15():
+    # Initialize gyro control and drive settings.
+    DRIVE_BASE.use_gyro(True)
+    await set_drivebase()
+    DRIVE_BASE.settings(
+        straight_speed=500,
+        straight_acceleration=300,
+        turn_rate=500,
+        turn_acceleration=400,
+    )
+
+    # Curve into the mission area.
+    await DRIVE_BASE.curve(675,46)
+    await DRIVE_BASE.straight(290)
+    # Operate the right attachment and adjust the robot's position.
+    await RIGHT_ATTACHMENT.run_angle(300,77)
+    await DRIVE_LEFT.run_angle(300,-200)
+
+    await DRIVE_BASE.straight(120)
+    await wait(500)
+
+    # Back away and turn to finish the route.
+    await DRIVE_BASE.straight(-47)
+    await DRIVE_BASE.turn(29)
+    await DRIVE_BASE.straight(-800)
+
+if __name__ == "__main__":
+    run_task(M15())

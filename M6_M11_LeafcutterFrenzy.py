@@ -25,7 +25,7 @@ async def M6_M11():
     await DRIVE_BASE.turn(-60) 
     await DRIVE_BASE.arc(350,100)
     await DRIVE_BASE.straight(145)
-    await DRIVE_LEFT.run_angle(360, -375)  # step 7 push leaves
+    await DRIVE_LEFT.run_angle(360, -395)  # step 7 push leaves
     set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=100,
@@ -33,7 +33,7 @@ async def M6_M11():
         turn_rate=200,
         turn_acceleration=200,
     )
-    await DRIVE_BASE.straight(210)
+    await DRIVE_BASE.straight(250)
     set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=500,
@@ -41,7 +41,8 @@ async def M6_M11():
         turn_rate=200,
         turn_acceleration=200,
     )
-    await DRIVE_BASE.straight(-40)  # step 10 back up from handle
+    #await DRIVE_BASE.straight(-40)  # step 10 back up from handle
+    await DRIVE_RIGHT.run_angle(300, -350)  # step 10.5 push leaves
     set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=900,
@@ -49,7 +50,7 @@ async def M6_M11():
         turn_rate=100,
         turn_acceleration=100,
     )
-    await DRIVE_BASE.turn(76)  # step 11 turn away from leaves
+    #await DRIVE_BASE.turn(76)  # step 11 turn away from leaves
     await DRIVE_BASE.straight(800)  # step 12 go home
     
 if __name__ == "__main__":

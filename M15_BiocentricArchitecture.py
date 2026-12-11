@@ -27,7 +27,7 @@ async def M15():
     await wait(500)
 
     # Back away and turn to finish the route.
-    await DRIVE_BASE.straight(-47)
+    await DRIVE_BASE.straight(-45)
     await DRIVE_BASE.turn(29)
     await DRIVE_BASE.straight(-800)
 

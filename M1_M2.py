@@ -67,7 +67,7 @@ async def M1_M2():
 	# Back away and return from the mission area.
 	await multitask(
 		LEFT_ATTACHMENT.run_angle(160, 56),
-		DRIVE_BASE.curve(-700, -60),
+		DRIVE_BASE.curve(-1200, -23),
 	)
 
 	#await DRIVE_BASE.curve(-400, -60)

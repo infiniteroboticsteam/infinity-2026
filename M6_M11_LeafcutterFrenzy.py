@@ -37,7 +37,7 @@ async def M6_M11():
         turn_rate=200,
         turn_acceleration=200,
     )
-    await DRIVE_BASE.straight(200)
+    await DRIVE_BASE.straight(250)
 
     # Restore travel speed, back away, and return home.
     DRIVE_BASE.settings(

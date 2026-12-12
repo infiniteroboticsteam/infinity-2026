@@ -51,7 +51,7 @@ async def M6_M11():
         turn_acceleration=100,
     )
     #await DRIVE_BASE.turn(76)  # step 11 turn away from leaves
-    await DRIVE_BASE.straight(800)  # step 12 go home
+    await DRIVE_BASE.straight(830)  # step 12 go home
     
 if __name__ == "__main__":
     run_task(M6_M11())

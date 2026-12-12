@@ -22,8 +22,8 @@ async def M9():
 
     # Back away, then reset settings for precise repositioning.
     await DRIVE_BASE.straight(-450)
-    await DRIVE_BASE.straight(70)
-    await DRIVE_BASE.straight(-70)
+    #await DRIVE_BASE.straight(70)
+    #await DRIVE_BASE.straight(-70)
     await set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=100,

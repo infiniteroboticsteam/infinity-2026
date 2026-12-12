@@ -18,7 +18,7 @@ async def M14():
 
     # Move to the task position, then back away.
     await DRIVE_BASE.straight(300)
-    await DRIVE_BASE.straight(-280) 
+    await DRIVE_BASE.straight(-300)
 
 if __name__ == "__main__":
     run_task(M14())

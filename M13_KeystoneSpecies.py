@@ -17,7 +17,7 @@ async def M13():
     DRIVE_BASE.use_gyro(True)
 
     # Approach the target and align the robot.
-    await DRIVE_BASE.straight(710)
+    await DRIVE_BASE.straight(720)
     await DRIVE_BASE.turn(43)
     await DRIVE_BASE.straight(120)
     await DRIVE_BASE.straight(-100)

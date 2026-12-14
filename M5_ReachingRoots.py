@@ -20,7 +20,7 @@ async def M5():
     #    RIGHT_ATTACHMENT.run_angle(1000, -180),
     #    DRIVE_BASE.straight(790),
     #)
-    await RIGHT_ATTACHMENT.run_angle(1000, -180)
+    await RIGHT_ATTACHMENT.run_angle(1000, -270)
     await DRIVE_BASE.straight(790),
     
     RIGHT_ATTACHMENT.control.limits(

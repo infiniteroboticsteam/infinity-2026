@@ -19,7 +19,7 @@ async def M3():
     await DRIVE_BASE.straight(333)
     await multitask(
         DRIVE_BASE.straight(-350),
-        RIGHT_ATTACHMENT.run_angle(1000, -180),
+        RIGHT_ATTACHMENT.run_angle(1000, -90),
 
     )
     

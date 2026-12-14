@@ -21,15 +21,15 @@ async def M15():
     await DRIVE_BASE.straight(290)
     # Operate the right attachment and adjust the robot's position.
     await RIGHT_ATTACHMENT.run_angle(300,77)
-    await DRIVE_LEFT.run_angle(300,-200)
+    await DRIVE_LEFT.run_angle(300,-210)
 
-    await DRIVE_BASE.straight(120)
+    await DRIVE_BASE.straight(130)
     await wait(500)
 
     # Back away and turn to finish the route.
-    await DRIVE_BASE.straight(-45)
+    await DRIVE_BASE.straight(-43)
     await DRIVE_BASE.turn(29)
-    await DRIVE_BASE.straight(-800)
+    await DRIVE_BASE.straight(-780)
 
 if __name__ == "__main__":
     run_task(M15())

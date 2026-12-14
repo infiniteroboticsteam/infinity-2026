@@ -15,7 +15,7 @@ async def M9_Max():
         straight_speed=400,
         straight_acceleration=300
     )
-    await DRIVE_BASE.straight(-200)
+    await DRIVE_BASE.straight(-300)
     await wait(500)
     await LEFT_ATTACHMENT.run_angle(100, -180)
 

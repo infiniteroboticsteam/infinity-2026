@@ -19,7 +19,7 @@ async def M13():
     # Approach the target and align the robot.
     await DRIVE_BASE.straight(720)
     await DRIVE_BASE.turn(43)
-    await DRIVE_BASE.straight(120)
+    await DRIVE_BASE.straight(100)
     await DRIVE_BASE.straight(-100)
     await DRIVE_LEFT.run_angle(100,60)
     await DRIVE_BASE.straight(15)

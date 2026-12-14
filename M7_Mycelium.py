@@ -16,7 +16,7 @@ async def M7():
 
 	# Follow the mission path and curve away at the end.
 	await DRIVE_BASE.curve(280,90)
-	await DRIVE_BASE.straight(470)
+	await DRIVE_BASE.straight(490)
 	await DRIVE_BASE.curve(-500,90)
 
 if __name__ == "__main__":

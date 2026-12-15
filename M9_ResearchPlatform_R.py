@@ -34,7 +34,7 @@ async def M9():
 
     # Turn into position and drive forward to finish the route.
     await DRIVE_BASE.straight(200)
-    await DRIVE_BASE.turn(30)
+    await DRIVE_BASE.turn(40)
     await set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=800,
@@ -43,7 +43,7 @@ async def M9():
         turn_acceleration=400,
     )
 
-    await DRIVE_BASE.straight(750)
+    await DRIVE_BASE.straight(800)
 
     #DRIVE_BASE.distance_control.limits(speed=500, acceleration=800, torque=1000)
 

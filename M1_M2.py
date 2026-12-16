@@ -64,10 +64,10 @@ async def M1_M2():
 	)
 	await multitask(
 		LEFT_ATTACHMENT.run_angle(160, 56),
-		DRIVE_BASE.curve(-1200, -23),
+		DRIVE_BASE.straight(-200),	
 	)
 
-	#await DRIVE_BASE.curve(-400, -60)
+	await DRIVE_BASE.curve(-400, -40)
 	#await DRIVE_BASE.straight(100)
 	print("Return complete")
 if __name__ == "__main__":

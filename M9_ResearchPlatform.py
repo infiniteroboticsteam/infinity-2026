@@ -3,14 +3,17 @@ from library import set_drivebase
 from robot_config import DRIVE_BASE, DRIVE_LEFT, LEFT_ATTACHMENT, RIGHT_ATTACHMENT
 
 async def M9_Max():
+    await set_drivebase()
     DRIVE_BASE.settings(
-        straight_speed=400,
-        straight_acceleration=400,
-        turn_rate=500,
+        straight_speed=700,
+        straight_acceleration=700,
+        turn_rate=400,
         turn_acceleration=400,
     )
-    await DRIVE_BASE.arc(-650,-61)
-    await DRIVE_LEFT.run_angle(300,-250)
+    
+    await DRIVE_BASE.arc(-600,-68)
+    await DRIVE_LEFT.run_angle(300,-280)
+    await set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=400,
         straight_acceleration=300
@@ -19,13 +22,15 @@ async def M9_Max():
     await wait(500)
     await LEFT_ATTACHMENT.run_angle(400, -160)
 
-    await DRIVE_BASE.turn(60)
+    await DRIVE_BASE.turn(35)
+    await set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=100,
         straight_acceleration=400
     )
     await wait (500)
     await DRIVE_BASE.straight(200)
+    await set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=900,
         straight_acceleration=900

@@ -9,7 +9,7 @@ async def M9_Max():
         turn_rate=500,
         turn_acceleration=400,
     )
-    await DRIVE_BASE.arc(-650,-60)
+    await DRIVE_BASE.arc(-650,-61)
     await DRIVE_LEFT.run_angle(300,-250)
     DRIVE_BASE.settings(
         straight_speed=400,
@@ -17,20 +17,19 @@ async def M9_Max():
     )
     await DRIVE_BASE.straight(-300)
     await wait(500)
-    await LEFT_ATTACHMENT.run_angle(100, -180)
+    await LEFT_ATTACHMENT.run_angle(400, -160)
 
-    await DRIVE_BASE.turn(45)
+    await DRIVE_BASE.turn(60)
     DRIVE_BASE.settings(
         straight_speed=100,
         straight_acceleration=400
     )
     await wait (500)
     await DRIVE_BASE.straight(200)
-    await DRIVE_BASE.turn(-25)
     DRIVE_BASE.settings(
         straight_speed=900,
         straight_acceleration=900
     )
-    await DRIVE_BASE.straight(800)
+    await DRIVE_BASE.straight(650)
 if __name__ == "__main__":
     run_task(M9_Max())

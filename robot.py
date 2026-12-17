@@ -48,8 +48,8 @@ async def main():
     await add_program(M1_M2, '1', Color.VIOLET) 
     await add_program(M3, '2', Color.YELLOW)
     await add_program(M5, '3', Color.RED)
-    await add_program(M9, '4', Color.RED)
-    #await add_program(M9_Max, '6', Color.RED)
+    #await add_program(M9, '4', Color.RED)
+    await add_program(M9_Max, '4', Color.RED)
     await add_program(M6_M11, '5', Color.RED) #Move From Left home to Right Home
     await add_program(M7, 'A', Color.RED) #mycelium
     await add_program(M13, 'B', Color.RED) #keystone species

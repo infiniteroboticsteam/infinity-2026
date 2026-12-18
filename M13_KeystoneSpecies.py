@@ -29,7 +29,7 @@ async def M13():
 
     await DRIVE_BASE.straight(-130)
     
-    await DRIVE_BASE.turn(15)
+    await DRIVE_BASE.turn(14)
     await set_drivebase()
     DRIVE_BASE.settings(
         straight_speed=500,

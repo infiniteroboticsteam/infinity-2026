@@ -10,7 +10,7 @@ async def M9_Max():
         turn_rate=400,
         turn_acceleration=400,
     )
-    
+    DRIVE_BASE.use_gyro(True)
     await DRIVE_BASE.arc(-600,-68)
     await DRIVE_LEFT.run_angle(300,-280)
     await set_drivebase()
@@ -22,6 +22,12 @@ async def M9_Max():
     await wait(500)
     await LEFT_ATTACHMENT.run_angle(400, -160)
 
+    await set_drivebase()
+    DRIVE_BASE.settings(
+        turn_rate=600,
+        turn_acceleration=400,
+    )
+    
     await DRIVE_BASE.turn(35)
     await set_drivebase()
     DRIVE_BASE.settings(
